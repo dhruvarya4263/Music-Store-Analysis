@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,company,address,city,state,country,postal_code,phone,fax,email,support_rep_id
+1,Olivia,Johnson,DataCorp,305 Main Street,Mumbai,Telangana,Canada,177452,+919136449539,+918798805426,olivia.johnson1@example.com,10
+2,Ava,Walker,InfoSys,197 Main Street,Bangalore,Telangana,India,491258,+919623563789,+918172022548,ava.walker2@example.com,6
+3,Noah,Wilson,GlobalTech,88 Main Street,Delhi,Karnataka,USA,923076,+919081647187,+919129159197,noah.wilson3@example.com,2
+4,Olivia,Clark,SkyNet,181 Main Street,Chennai,Karnataka,UK,930002,+919211914711,+917823747968,olivia.clark4@example.com,12
+5,John,Smith,GlobalTech,817 Main Street,Mumbai,Tamil Nadu,USA,113792,+917902729013,+917715053545,john.smith5@example.com,14
+6,James,Johnson,SkyNet,766 Main Street,Chennai,Tamil Nadu,India,600558,+917934055676,+917203721246,james.johnson6@example.com,19
+7,Liam,Moore,BlueWave,999 Main Street,Bangalore,Tamil Nadu,UK,189710,+919090899667,+919899854967,liam.moore7@example.com,11
+8,Noah,Smith,InfoSys,714 Main Street,Chennai,Delhi,USA,615316,+917391200604,+918569712047,noah.smith8@example.com,10
+9,Mia,Clark,TechSoft,121 Main Street,Pune,Delhi,Canada,120602,+917695267477,+918924748780,mia.clark9@example.com,19
+10,Noah,Lewis,BlueWave,320 Main Street,Pune,Telangana,UK,982518,+917735123751,+918111580226,noah.lewis10@example.com,18
+11,Olivia,Brown,TechSoft,827 Main Street,Bangalore,Karnataka,India,756991,+919214428077,+917118294896,olivia.brown11@example.com,5
+12,Noah,Lewis,SkyNet,257 Main Street,Pune,Telangana,Canada,287772,+918895247380,+918532818260,noah.lewis12@example.com,20
+13,James,Wilson,TechSoft,816 Main Street,Hyderabad,Delhi,UK,654443,+917511626586,+919613842914,james.wilson13@example.com,12
+14,Ethan,Walker,GlobalTech,984 Main Street,Mumbai,Maharashtra,USA,860041,+918577991591,+917777396551,ethan.walker14@example.com,7
+15,Sophia,Walker,DataCorp,192 Main Street,Hyderabad,Delhi,India,782726,+918255538074,+918188682657,sophia.walker15@example.com,20
+16,James,Taylor,BlueWave,15 Main Street,Mumbai,Karnataka,Canada,863210,+917463516090,+919714701262,james.taylor16@example.com,18
+17,John,Johnson,InfoSys,787 Main Street,Delhi,Tamil Nadu,USA,428332,+919293874580,+919980894385,john.johnson17@example.com,1
+18,Noah,Johnson,TechSoft,230 Main Street,Pune,Tamil Nadu,USA,670779,+917605204676,+918197616072,noah.johnson18@example.com,5
+19,Noah,Taylor,BlueWave,42 Main Street,Mumbai,Tamil Nadu,USA,168400,+917734783900,+919546272268,noah.taylor19@example.com,12
+20,James,Walker,BlueWave,293 Main Street,Mumbai,Telangana,Canada,476335,+918447498000,+919201593091,james.walker20@example.com,12
+21,Sophia,Johnson,TechSoft,926 Main Street,Pune,Tamil Nadu,UK,334977,+918664682845,+919251515376,sophia.johnson21@example.com,9
+22,Ethan,Lewis,InfoSys,317 Main Street,Mumbai,Telangana,India,701394,+917075796834,+918895217323,ethan.lewis22@example.com,4
+23,Liam,Walker,BlueWave,308 Main Street,Pune,Karnataka,Canada,332681,+917895064271,+919651284524,liam.walker23@example.com,6
+24,James,Johnson,TechSoft,865 Main Street,Mumbai,Maharashtra,India,691660,+918157894067,+917054654954,james.johnson24@example.com,1
+25,Ethan,Wilson,TechSoft,567 Main Street,Mumbai,Delhi,Canada,381033,+918170851702,+917704006089,ethan.wilson25@example.com,2
+26,John,Johnson,InfoSys,579 Main Street,Mumbai,Telangana,India,575418,+919568703583,+919364162829,john.johnson26@example.com,13
+27,Emma,Davis,GlobalTech,174 Main Street,Pune,Tamil Nadu,Canada,213924,+917365229160,+917207520740,emma.davis27@example.com,7
+28,Emma,Clark,TechSoft,55 Main Street,Bangalore,Delhi,Canada,230173,+919770099625,+919332576808,emma.clark28@example.com,10
+29,Olivia,Smith,BlueWave,261 Main Street,Mumbai,Karnataka,Canada,329440,+919182798673,+918430845165,olivia.smith29@example.com,19
+30,Sophia,Walker,GlobalTech,327 Main Street,Chennai,Karnataka,Canada,511910,+918324980527,+917032316615,sophia.walker30@example.com,18
+31,Sophia,Lewis,SkyNet,547 Main Street,Chennai,Maharashtra,Canada,321005,+917046021997,+918600408927,sophia.lewis31@example.com,10
+32,Sophia,Davis,BlueWave,170 Main Street,Hyderabad,Delhi,Canada,372776,+918858204977,+919382897149,sophia.davis32@example.com,6
+33,John,Clark,GlobalTech,355 Main Street,Mumbai,Maharashtra,Canada,312119,+918829824155,+918768793112,john.clark33@example.com,10
+34,Noah,Lewis,GlobalTech,309 Main Street,Hyderabad,Telangana,India,801528,+919262390866,+917531123077,noah.lewis34@example.com,14
+35,Mia,Brown,BlueWave,841 Main Street,Hyderabad,Tamil Nadu,USA,630193,+918442193355,+919707621208,mia.brown35@example.com,20
+36,John,Brown,InfoSys,60 Main Street,Delhi,Delhi,USA,893232,+917468413824,+917174556163,john.brown36@example.com,16
+37,Emma,Taylor,SkyNet,156 Main Street,Hyderabad,Maharashtra,USA,260280,+917339884234,+918180203006,emma.taylor37@example.com,3
+38,Ethan,Lewis,GlobalTech,363 Main Street,Chennai,Telangana,USA,690321,+917295713569,+917798069745,ethan.lewis38@example.com,5
+39,Liam,Clark,TechSoft,522 Main Street,Bangalore,Karnataka,India,991096,+918901244026,+919824545365,liam.clark39@example.com,14
+40,Olivia,Clark,DataCorp,369 Main Street,Delhi,Maharashtra,USA,676359,+919302316554,+918591904731,olivia.clark40@example.com,13
+41,Emma,Taylor,SkyNet,694 Main Street,Chennai,Delhi,USA,899355,+918869352823,+919207220865,emma.taylor41@example.com,20
+42,Sophia,Davis,GlobalTech,328 Main Street,Bangalore,Maharashtra,UK,778045,+918916746302,+917130491508,sophia.davis42@example.com,8
+43,Ava,Walker,InfoSys,770 Main Street,Chennai,Telangana,India,272726,+917502572883,+917775838786,ava.walker43@example.com,16
+44,Noah,Lewis,TechSoft,801 Main Street,Hyderabad,Maharashtra,Canada,166806,+919878090083,+917029269450,noah.lewis44@example.com,18
+45,Noah,Wilson,InfoSys,985 Main Street,Chennai,Maharashtra,India,581426,+919448690386,+917029938196,noah.wilson45@example.com,13
+46,Noah,Wilson,TechSoft,750 Main Street,Bangalore,Karnataka,UK,893249,+918419107338,+917935027488,noah.wilson46@example.com,19
+47,Ethan,Lewis,SkyNet,312 Main Street,Bangalore,Telangana,India,592775,+917863638290,+918458079889,ethan.lewis47@example.com,16
+48,Emma,Lewis,InfoSys,509 Main Street,Chennai,Karnataka,UK,811908,+918084055470,+919692909496,emma.lewis48@example.com,1
+49,John,Brown,BlueWave,238 Main Street,Chennai,Tamil Nadu,USA,459406,+917049832391,+917075518170,john.brown49@example.com,18
+50,Mia,Walker,GlobalTech,490 Main Street,Chennai,Maharashtra,India,813195,+919689064166,+918966857784,mia.walker50@example.com,20
+51,Ava,Moore,BlueWave,123 Main Street,Pune,Delhi,India,122127,+918580766369,+917528626660,ava.moore51@example.com,7
+52,Noah,Walker,TechSoft,891 Main Street,Hyderabad,Telangana,Canada,524240,+919839510911,+917256447569,noah.walker52@example.com,9
+53,Noah,Walker,GlobalTech,382 Main Street,Delhi,Maharashtra,USA,132483,+919736683494,+919497208929,noah.walker53@example.com,18
+54,Mia,Taylor,SkyNet,947 Main Street,Delhi,Maharashtra,UK,218275,+917535412960,+919751861760,mia.taylor54@example.com,12
+55,Olivia,Wilson,TechSoft,119 Main Street,Mumbai,Tamil Nadu,USA,373498,+918976060472,+917806955726,olivia.wilson55@example.com,4
+56,John,Johnson,BlueWave,203 Main Street,Mumbai,Maharashtra,India,145639,+918693258617,+919503338994,john.johnson56@example.com,14
+57,James,Taylor,SkyNet,645 Main Street,Hyderabad,Telangana,Canada,627407,+919723946994,+917927668262,james.taylor57@example.com,7
+58,Liam,Brown,SkyNet,908 Main Street,Pune,Telangana,India,409751,+918521532650,+917203317902,liam.brown58@example.com,16
+59,Sophia,Smith,DataCorp,400 Main Street,Pune,Tamil Nadu,India,655975,+917212921878,+918532968665,sophia.smith59@example.com,2
+60,James,Clark,TechSoft,272 Main Street,Delhi,Delhi,India,550325,+917564304541,+918310951427,james.clark60@example.com,1
+61,Mia,Smith,BlueWave,802 Main Street,Mumbai,Maharashtra,India,385770,+919056628492,+919658391281,mia.smith61@example.com,16
+62,Ethan,Smith,DataCorp,823 Main Street,Mumbai,Telangana,USA,241437,+919565150279,+917098863715,ethan.smith62@example.com,14
+63,Olivia,Taylor,GlobalTech,129 Main Street,Chennai,Delhi,Canada,230698,+918022198094,+918538779234,olivia.taylor63@example.com,15
+64,Mia,Smith,BlueWave,990 Main Street,Bangalore,Tamil Nadu,USA,159622,+918925583034,+919046830509,mia.smith64@example.com,16
+65,Emma,Davis,SkyNet,593 Main Street,Pune,Karnataka,USA,561615,+917025377667,+919925324161,emma.davis65@example.com,7
+66,Noah,Clark,DataCorp,902 Main Street,Mumbai,Tamil Nadu,Canada,622401,+918976837097,+917864498801,noah.clark66@example.com,3
+67,Ava,Davis,DataCorp,271 Main Street,Delhi,Tamil Nadu,USA,235424,+917417510100,+918526484390,ava.davis67@example.com,4
+68,Ethan,Brown,SkyNet,858 Main Street,Hyderabad,Tamil Nadu,USA,296456,+919602096331,+919150793811,ethan.brown68@example.com,9
+69,James,Davis,DataCorp,11 Main Street,Mumbai,Telangana,India,945353,+917228022980,+918908368787,james.davis69@example.com,1
+70,Ethan,Lewis,BlueWave,998 Main Street,Delhi,Delhi,USA,201840,+917844898049,+919139222812,ethan.lewis70@example.com,8
+71,Sophia,Lewis,BlueWave,554 Main Street,Chennai,Karnataka,USA,507933,+918622509520,+918033507158,sophia.lewis71@example.com,18
+72,Emma,Clark,TechSoft,41 Main Street,Pune,Tamil Nadu,India,410094,+918153038317,+919471883475,emma.clark72@example.com,19
+73,Liam,Wilson,DataCorp,201 Main Street,Chennai,Delhi,USA,287119,+918029175171,+917334932879,liam.wilson73@example.com,20
+74,Mia,Davis,GlobalTech,148 Main Street,Pune,Karnataka,USA,981813,+919261555447,+917200548234,mia.davis74@example.com,17
+75,Ava,Davis,BlueWave,293 Main Street,Delhi,Tamil Nadu,UK,504111,+919199844495,+918834080048,ava.davis75@example.com,18
+76,Ethan,Taylor,TechSoft,156 Main Street,Pune,Telangana,India,982163,+917240775503,+918195188694,ethan.taylor76@example.com,3
+77,Mia,Clark,DataCorp,588 Main Street,Bangalore,Maharashtra,India,671259,+919373211842,+918741083068,mia.clark77@example.com,12
+78,Noah,Moore,GlobalTech,727 Main Street,Pune,Delhi,UK,693502,+918775103350,+917025917234,noah.moore78@example.com,1
+79,James,Johnson,SkyNet,557 Main Street,Chennai,Karnataka,India,318787,+918848349692,+918416081164,james.johnson79@example.com,15
+80,Mia,Walker,InfoSys,105 Main Street,Chennai,Karnataka,Canada,511304,+918054325356,+919005556046,mia.walker80@example.com,20
+81,Mia,Moore,BlueWave,515 Main Street,Chennai,Telangana,India,673860,+917681413936,+919605086410,mia.moore81@example.com,2
+82,Olivia,Clark,SkyNet,9 Main Street,Delhi,Karnataka,India,889519,+919207592869,+918520582906,olivia.clark82@example.com,13
+83,Ethan,Brown,TechSoft,923 Main Street,Delhi,Tamil Nadu,UK,198662,+918390796422,+919648872685,ethan.brown83@example.com,18
+84,Ethan,Moore,GlobalTech,128 Main Street,Mumbai,Karnataka,India,156184,+917877891829,+917855947721,ethan.moore84@example.com,13
+85,Noah,Johnson,TechSoft,936 Main Street,Mumbai,Telangana,UK,229241,+917231343850,+919314266597,noah.johnson85@example.com,10
+86,Ava,Johnson,BlueWave,325 Main Street,Pune,Maharashtra,India,605040,+917724348174,+918980974324,ava.johnson86@example.com,18
+87,Ethan,Wilson,TechSoft,427 Main Street,Pune,Tamil Nadu,Canada,242608,+918252373233,+917875831926,ethan.wilson87@example.com,19
+88,Liam,Lewis,InfoSys,348 Main Street,Pune,Tamil Nadu,USA,634099,+919387274466,+917651219321,liam.lewis88@example.com,6
+89,Mia,Walker,SkyNet,875 Main Street,Mumbai,Delhi,Canada,539167,+917953144133,+918755068764,mia.walker89@example.com,16
+90,Mia,Davis,DataCorp,100 Main Street,Chennai,Tamil Nadu,USA,632381,+918882823943,+917670478349,mia.davis90@example.com,14
+91,Noah,Clark,InfoSys,141 Main Street,Chennai,Tamil Nadu,India,486074,+918560208680,+918235992608,noah.clark91@example.com,6
+92,Ethan,Wilson,SkyNet,351 Main Street,Hyderabad,Telangana,India,229522,+917637938900,+917419293677,ethan.wilson92@example.com,14
+93,Mia,Taylor,DataCorp,991 Main Street,Delhi,Karnataka,Canada,645624,+917279869960,+919802912153,mia.taylor93@example.com,5
+94,Ava,Brown,DataCorp,355 Main Street,Hyderabad,Maharashtra,UK,220662,+918349976593,+919482772898,ava.brown94@example.com,19
+95,James,Brown,SkyNet,738 Main Street,Bangalore,Telangana,Canada,783948,+918061328236,+917768457359,james.brown95@example.com,9
+96,Olivia,Taylor,GlobalTech,531 Main Street,Chennai,Telangana,USA,992121,+918773845446,+917502986920,olivia.taylor96@example.com,6
+97,James,Taylor,SkyNet,544 Main Street,Bangalore,Maharashtra,UK,284810,+917603030191,+918669901460,james.taylor97@example.com,16
+98,Sophia,Clark,InfoSys,903 Main Street,Bangalore,Maharashtra,USA,474643,+917992672155,+919791578396,sophia.clark98@example.com,15
+99,Ethan,Wilson,TechSoft,405 Main Street,Bangalore,Maharashtra,USA,658978,+917357675936,+918389917165,ethan.wilson99@example.com,11
+100,Emma,Lewis,TechSoft,232 Main Street,Hyderabad,Karnataka,UK,777189,+917604369011,+917258806988,emma.lewis100@example.com,3
